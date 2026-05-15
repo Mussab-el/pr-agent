@@ -1,6 +1,13 @@
+[config]
+model = "bedrock/anthropic.claude-3-5-sonnet-20241022-v2:0"
+fallback_models = ["bedrock/anthropic.claude-3-haiku-20240307-v1:0"]
+
 [pr_reviewer]
 enable_review_labels_effort = true
 enable_auto_approval = true
+
+[pr_code_suggestions]
+commitable_code_suggestions = true
 
 [github_app]
 pr_commands = [
